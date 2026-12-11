@@ -1,0 +1,19 @@
+{
+  "name": "Colégio Ramo Verde - Gestão",
+  "short_name": "Ramo Verde",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6faf3",
+  "theme_color": "#075b2a",
+  "description": "Gestão académica e financeira offline do Colégio Ramo Verde",
+  "icons": [
+    {
+      "src": "./icon-academy.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
